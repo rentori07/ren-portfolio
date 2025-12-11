@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ren — Portfolio</title>
+  <meta name="description" content="Ren Portfolio — Projects, resume and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Welcome to my Portfolio</a>
+
+      <button id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" class="nav-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi! I’m Ren.</h1>
+          <p class="lead">I build reliable data systems, manages projects and turn messy spreadsheets into a meaningful insights. I specialise in data entry, data cleaning. I’m an experienced professional with over 18 years of combined experience across various technical and administrative roles. I’m a detail-oriented individual who’s passionate about efficiency, problem-solving and delivering high-quality results in every task I take on. Throughout my career, I’ve handled a wide range of responsibilities from data entry and administrative support to a more technical positions such as Quality Assurance, Business Analyst, DevOps and DevOps Engineer. This experience has given me strong analytical, organizational and communication skills. Where I’m comfortable working with both data and people, adapting quickly to different tools, systems and workflows.</p>
+          <p class="cta-row">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn ghost" href="assets/Reynaldo Resume Updated1.pdf" target="_blank" rel="noopener">Download Resume</a>
+          </p>
+          <ul class="meta">
+            <li><strong>Role:</strong> Data Entry • Business Data Analyst • QA Tester • Business Analyst • DevOps </li>
+            <li><strong>Location:</strong> Philippines</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <img src="assets/Data-Transformation-Cleaning.jpg" alt="Screenshot or portrait" />
+          <figcaption>Example: Data Transformation cleaning snapshot</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="section-sub">High level of my work and short descriptions and tools I used.</p>
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project cards: duplicate & replace content with your projects -->
+          <article class="project-card" data-project='{
+  "title": "Data Transformation",
+  "desc": "Daily reports provided to us arrive as DAT files, which cannot be directly converted to Excel due to their complex data structure. A transformation process was required to match the DAT report format accurately. I cleaned and transformed over 100k+ rows and created automated validation scripts to streamline the entire workflow.",
+  "tools": ["DAT", "Microsoft Excel", "Macro"],
+  "images": ["assets/Data-Transformation-Result.jpg"]
+}'>
+  <img src="assets/Data-Transformation-Result-thumb.jpg" alt="Data Transformation thumbnail" />
+
+  <div class="project-body">
+    <h3>Data Transformation</h3>
+    <p>Transformed DAT files into structured Excel datasets, cleaned 100k+ rows, and implemented automated validation scripts.</p>
+    <p class="project-meta">Tools: DAT, Microsoft Excel, Macro</p>
+
+    <div class="project-actions">
+      <button class="btn small view-project">View</button>
+    
+    </div>
+  </div>
+</article>
+
+          <article class="project-card" data-project='{"title":"Dashboard Report","desc":"Designed and built a dynamic dashboard report that visualizes data trends and supports decision-making.","tools":["Google Sheets, Excel, PowerBI, SQL database, Oracle SQL"],"images":["assets/Dashboard-PBI.jpg"]}'>
+            <img src="assets/Dashboard-PBI.jpg" alt="Dashboard thumbnail" />
+            <div class="project-body">
+              <h3>Dashboard</h3>
+              <p>Developed an interactive dashboard report to visualize key metrics and insights.</p>
+              <p class="project-meta">Tools: Google Sheets, Excel, PowerBI, SQL database, Oracle SQL</p>
+              <div class="project-actions">
+                <button class="btn small view-project">View</button>
+              
+              </div>
+            </div>
+          </article>
+
+          <!-- Add more project cards here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section alt">
+      <div class="container about-grid">
+	  <div class="about-photo">
+	  <img src="assets/RT-Profile.jpg" alt="Profile Photo">
+	  </div>
+        <div class="about-me">
+          <h2>About Me</h2>
+          <p>My expertise as Data Entry gained my experiences in organizing, validating and transforming data into useful outputs. I work efficiently with large datasets, keep data accuracy high and communicate results clearly to stakeholders. As a business analyst my role revolves on understanding business needs, reviewing requirements and finding gaps between stakeholders and dev team. I have a 13 years of solid experience in full system development lifecycle including designing, implementing and developing test plans, test cases and manual script. Performs functional and regression, API testing on various applications such as web (safari, edge, chrome), desktop and mobile application using manual testing methods. Validate, verify, communicate and resolve software issues through careful, thoroughly documented testing. Previously worked as a Business Data Analyst, analyzing data from various sources, review the data for errors, aggregate the information, build tables and charts for Management, Underwriting, Actuarial, Data Science and Predictive Modeling teams. My experience in DevOps and operations as well has strengthened my ability to coordinate between technical and non-technical teams, manage risks and maintain clear communication throughout the project lifecycle. I’m highly organized, detail-oriented, team player and proactive in identifying potential blockers before they escalate. With my hands on experience, problem-solving mindset and commitment to delivering quality results, I’m confident I can contribute effectively and drive successful outcomes to whatever role I’m taking.</p>
+          <ul>
+            <li>Accurate data entry & validation workflows</li>
+            <li>Process improvement & automation</li>
+            <li>Project coordination & stakeholder communication</li>
+          </ul>
+        </div>
+        <div class="skills">
+          <h3>Skills & Tools</h3>
+          <div class="skill-list">
+            <span>Google Sheets</span>
+            <span>Excel</span>
+            <span>SQL Database</span>
+            <span>MS Office</span>
+            <span>Data cleaning</span>
+            <span>Documentation</span>
+			<span>Postman</span>
+			<span>AWD</span>
+			<span>Cyberlife</span>
+			<span>CMS</span>
+			<span>wmA</span>
+			<span>Business Analyst</span>
+			<span>Oracle SQL</span>
+			<span>Jira</span>
+			<span>Github</span>
+			<span>QA Tester</span>
+			<span>Selenium</span>
+			<span>PowerBI</span>
+			<span>Eclipse</span>
+			<span>Postman</span>
+			<span>HTML</span>
+			<span>Service Now</span>
+			<span>Java</span>
+			<span>Attention to Detail</span>
+			<span>Proficient in Data Entry Tools</span>
+			<span>Problem-Solving Skills</span>
+			<span>Azure</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="section">
+      <div class="container">
+        <h2 class="section-title">Resume</h2>
+        <p>Download the PDF version or view quick highlights.</p>
+
+        <div class="resume-grid">
+          <div class="resume-card">
+            <h3>Experience Highlights</h3>
+			
+			<li>Processed 100,000+ monthly records with 99.8% accuracy</li>
+              <li>Implemented validation rules reducing errors by 70%</li>
+              <li>Coordinated cross-team project delivering milestone on time</li>
+			<li>Conducted workshops and process documentation</li>
+<li>Designed and implemented test strategies ensuring complete coverage</li>
+<li>Collaborated with developers, users, and vendors for UAT</li>
+<li>Monitored and managed defects through release cycles</li>
+<li>Built and managed Azure Data Factory pipelines</li>
+<li>Automated test scenarios for data validation</li>
+<li>Documented workflows and coordinated deployments</li>
+<li>Led QA testing and documentation for insurance apps</li>
+<li>Delivered 22 defect-free project releases</li>
+<li>Developed reports and dashboards using SQL and Power BI</li>
+              
+			   <li>Mentored QA trainees and ensured high quality standards</li>
+			    <li>Supported UAT and production deployment</li>
+				 <li>Conducted system, regression, and integration testing</li>
+            </ul>
+          </div>
+
+          <div class="resume-card">
+            <h3>Education & Trainings Attended</h3>
+            <p>Bachelors Degree of Bachelor of Science in Computer Science.</p>
+			<p>Excel Training Level 1,2,3.</p>
+			<p>How Managers Create a Culture of Belonging.</p>
+			<p>Quick Scripts for Difficult Conversations .</p>
+			<p>AI-Powered Excel: Mastering Built-In Automation Features.</p>
+			<p>A Manager’s Guide to Inclusive Teams .</p>
+			<p>DevOps Dojo White Belt .</p>
+			<p>Kanban Overview.</p>
+			<p>Agile at Work: Planning with Agile User Stories .</p>
+			<p>SQL Server Integration Services.</p>
+			
+            <a class="btn" href="assets/Reynaldo Resume Updated1.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>Want to work together? Email me or use the quick contact form.</p>
+          <p><strong>Email:</strong> <a href="mailto:rentorion84@gmail.com">rentorion84@gmail.com</a></p>
+          <p><strong>Location:</strong> Philippines</p>
+        </div>
+
+        <form id="contact-form" class="contact-form" action="mailto:rentorion84@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send</button>
+            <button class="btn ghost" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ren — Built with care • <a href="#top">Top</a></p>
+      <div class="social">
+        <!-- add your links -->
+        
+        <a href="#" aria-label="GitHub">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project modal (hidden by default) -->
+  <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
